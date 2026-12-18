@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/hero-banner.svg" alt="Ruslan Xusenov — Full-Stack Mobile & Backend Engineer" width="100%" />
+  <img src="https://raw.githubusercontent.com/Ruslan-Xusenov/Ruslan-xusenov/main/assets/hero-banner.png" alt="Ruslan Xusenov — Full-Stack Mobile & Backend Engineer" width="100%" />
 </p>
 
 <p align="center">
@@ -18,13 +18,13 @@
 
 ### Men haqimda
 
-<img src="./assets/ruslan-profile.png" align="right" width="190" alt="Ruslan Xusenov" />
+<img src="https://raw.githubusercontent.com/Ruslan-Xusenov/Ruslan-xusenov/main/assets/ruslan-profile.png" align="right" width="190" alt="Ruslan Xusenov" />
 
 **Toshkent Davlat Iqtisodiyot Universiteti (TSUE)** — *Axborot Xavfsizligi* yo‘nalishi talabasi hamda **Full-Stack Mobile & Backend** dasturchiman. Real foydalanuvchilar uchun tez, minimalistik (Apple HIG / Liquid Glass darajasida toza UI) va yuqori xavfsizlik standartlariga asoslangan mobil hamda veb-tizimlar yarataman.
 
 - **Asosiy e’tibor:** end-to-end arxitektura — mobil ilovadan (`iOS` / `Android`) tortib xavfsiz `REST API`, `PostgreSQL`, `Telegram Bot` integratsiyasi va `Docker / Nginx / SSL` production deployigacha.
 - **Xavfsizlik yondashuvi:** `scrypt` + `timingSafeEqual`, rotating refresh tokenlar, qat’iy RBAC, `zod` schema validatsiya, rate-limiting va server/VPS himoyasi.
-- **Joylashuv:** Navoiy viloyati Zarafshon shahri · **Aloqa:** [info@ruslandev.uz](mailto:info@ruslandev.uz)
+- **Joylashuv:** Toshkent, O‘zbekiston · **Aloqa:** [info@ruslandev.uz](mailto:info@ruslandev.uz)
 
 <br clear="both" />
 
