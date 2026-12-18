@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Ruslan Xusenov — Full-Stack Mobile & Backend Engineer">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050814"/>
+      <stop offset="55%" stop-color="#0B1426"/>
+      <stop offset="100%" stop-color="#0A1F44"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="82%" cy="28%" r="55%">
+      <stop offset="0%" stop-color="#0A84FF" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#0A84FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="15%" cy="85%" r="45%">
+      <stop offset="0%" stop-color="#5E5CE6" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#5E5CE6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cardStroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.05"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="340" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="340" rx="22" fill="url(#glow1)"/>
+  <rect width="1200" height="340" rx="22" fill="url(#glow2)"/>
+  <rect x="1" y="1" width="1198" height="338" rx="21" fill="none" stroke="url(#cardStroke)" stroke-width="1.5"/>
+
+  <!-- Top Status Pill -->
+  <rect x="52" y="42" width="338" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.14"/>
+  <circle cx="72" cy="58" r="5" fill="#30D158"/>
+  <text x="88" y="63" fill="#E5E7EB" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">Full-Stack Engineer · Axborot Xavfsizligi</text>
+
+  <!-- Main Heading -->
+  <text x="52" y="138" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="50" font-weight="800" letter-spacing="-1.2">Ruslan Xusenov</text>
+  <text x="52" y="178" fill="#A1A1AA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="500">Mobile (iOS &amp; Android) · High-Security Backend · Production DevOps</text>
+  <text x="52" y="208" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="500">Toshkent Davlat Iqtisodiyot Universiteti (TSUE) · Toshkent, O‘zbekiston</text>
+
+  <!-- Tech Tags -->
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">
+    <rect x="52" y="246" width="198" height="36" rx="18" fill="#0A84FF" fill-opacity="0.16" stroke="#0A84FF" stroke-opacity="0.45"/>
+    <text x="151" y="269" text-anchor="middle" fill="#60A5FA">React Native · TypeScript</text>
+
+    <rect x="262" y="246" width="178" height="36" rx="18" fill="#30D158" fill-opacity="0.14" stroke="#30D158" stroke-opacity="0.40"/>
+    <text x="351" y="269" text-anchor="middle" fill="#4ADE80">Go · Node.js · Django</text>
+
+    <rect x="452" y="246" width="198" height="36" rx="18" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.18"/>
+    <text x="551" y="269" text-anchor="middle" fill="#E4E4E7">AppSec · Docker · VPS</text>
+  </g>
+
+  <!-- Right Terminal Summary Card -->
+  <rect x="748" y="48" width="400" height="244" rx="18" fill="#0D1117" fill-opacity="0.88" stroke="#FFFFFF" stroke-opacity="0.14"/>
+  <circle cx="774" cy="72" r="5.5" fill="#FF5F56"/>
+  <circle cx="794" cy="72" r="5.5" fill="#FFBD2E"/>
+  <circle cx="814" cy="72" r="5.5" fill="#27C93F"/>
+  <text x="948" y="76" text-anchor="middle" fill="#6B7280" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">ruslan.profile.ts</text>
+  <line x1="749" y1="94" x2="1147" y2="94" stroke="#FFFFFF" stroke-opacity="0.08"/>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13.5">
+    <text x="772" y="128" fill="#7DD3FC">role</text>
+    <text x="858" y="128" fill="#6B7280">:</text>
+    <text x="876" y="128" fill="#E5E7EB">"Mobile &amp; Backend Dev",</text>
+
+    <text x="772" y="160" fill="#7DD3FC">flagship</text>
+    <text x="858" y="160" fill="#6B7280">:</text>
+    <text x="876" y="160" fill="#34D399">"ZaraMarket Super-App",</text>
+
+    <text x="772" y="192" fill="#7DD3FC">security</text>
+    <text x="858" y="192" fill="#6B7280">:</text>
+    <text x="876" y="192" fill="#E5E7EB">"JWT · RBAC · TLS · Audit",</text>
+
+    <text x="772" y="224" fill="#7DD3FC">stack</text>
+    <text x="858" y="224" fill="#6B7280">:</text>
+    <text x="876" y="224" fill="#E5E7EB">["TS", "Go", "Python"],</text>
+
+    <text x="772" y="256" fill="#7DD3FC">email</text>
+    <text x="858" y="256" fill="#6B7280">:</text>
+    <text x="876" y="256" fill="#93C5FD">"info@ruslandev.uz"</text>
+  </g>
+</svg>
